@@ -38,14 +38,14 @@ Currently focused on **Rust and Solana development**, while exploring smart cont
 <div align="center">
 
 <a href="https://paygate402.freebuff.app/">
-  <img src="https://img.shields.io/badge/🚀_PAYGATE402-LIVE_DEMO-00C9B7?style=for-the-badge&labelColor=0D1117" alt="PAYGATE402 live demo" />
+  <img src="https://img.shields.io/badge/%E2%97%86%20PAYGATE402-LIVE%20DEMO-9945FF?style=for-the-badge&logo=solana&logoColor=white&labelColor=0D1117" alt="PAYGATE402 live demo — Solana" />
 </a>
 
 ### PAYGATE402 — Pay-per-query Agent
 
-A payment-enabled AI agent experience where users pay per query. Explore the live application:
+PayGate402 is a digital tollbooth that lets AI agents pay tiny amounts of money per search or task automatically—without needing credit cards, subscriptions, or API keys.
 
-<a href="https://paygate402.freebuff.app/">**Open PAYGATE402 →**</a>
+<a href="https://paygate402.freebuff.app/">**Explore the live demo →**</a>
 
 ---
 
