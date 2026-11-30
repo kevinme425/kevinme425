@@ -37,6 +37,18 @@ Currently focused on **Rust and Solana development**, while exploring smart cont
 
 <div align="center">
 
+<a href="https://paygate402.freebuff.app/">
+  <img src="https://img.shields.io/badge/🚀_PAYGATE402-LIVE_DEMO-00C9B7?style=for-the-badge&labelColor=0D1117" alt="PAYGATE402 live demo" />
+</a>
+
+### PAYGATE402 — Pay-per-query Agent
+
+A payment-enabled AI agent experience where users pay per query. Explore the live application:
+
+<a href="https://paygate402.freebuff.app/">**Open PAYGATE402 →**</a>
+
+---
+
 <a href="https://github.com/kevinme425/sui-payment-kit">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=kevinme425&repo=sui-payment-kit&theme=github_dark&hide_border=true&title_color=9F7AEA&icon_color=9F7AEA" />
 </a>
