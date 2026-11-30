@@ -43,7 +43,7 @@ Currently focused on **Rust and Solana development**, while exploring smart cont
 
 ### PAYGATE402 — Pay-per-query Agent
 
-PayGate402 is a digital tollbooth that lets AI agents pay tiny amounts of money per search or task automatically—without needing credit cards, subscriptions, or API keys.
+PayGate402 is a digital tollbooth that lets AI agents make tiny micropayments per search or task automatically—without needing credit cards, subscriptions, or API keys.
 
 <a href="https://paygate402.freebuff.app/">**Explore the live demo →**</a>
 
